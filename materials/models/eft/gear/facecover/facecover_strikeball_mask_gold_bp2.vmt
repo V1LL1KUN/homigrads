@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/eft/gear/facecover/facecover_strikeball_mask_gold_bp2"
+    "$bumpmap" "models/eft/gear/facecover/facecover_strikeball_mask_nrm"
+    "$phongexponenttexture" "models/eft/gear/facecover/facecover_strikeball_mask_gloss"
+
+    "$phong" "1"
+    "$phongboost" "0.2"
+    "$phongexponent" "20"
+    "$phongfresnelranges" "[1 0.5 0]"
+    // "$phongalbedotint" "1"
+    "$phongalbedoboost" "115"
+    "$phongalbedotint" "1"
+
+    "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "0.015"
+    "$envmap"   "env_cubemap"
+    "$envmaptint" "[0.05 0.05 0.05]"
+}
